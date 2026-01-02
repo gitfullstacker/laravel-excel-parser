@@ -1,0 +1,61 @@
+{
+    "name": "gitfullstacker/laravel-excel-parser",
+    "description": "A Laravel package for parsing Excel files with multiple format support",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "excel",
+        "parser",
+        "phpspreadsheet",
+        "xlsx",
+        "csv",
+        "import"
+    ],
+    "homepage": "https://github.com/gitfullstacker/laravel-excel-parser",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Hai Chi",
+            "email": "chenxidev1129@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "illuminate/support": "^9.0|^10.0|^11.0",
+        "phpoffice/phpspreadsheet": "^1.29"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^7.0|^8.0",
+        "phpunit/phpunit": "^9.5|^10.0",
+        "mockery/mockery": "^1.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "GitFullStacker\\ExcelParser\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "GitFullStacker\\ExcelParser\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test-coverage": "vendor/bin/phpunit --coverage-html coverage"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "GitFullStacker\\ExcelParser\\ExcelParserServiceProvider"
+            ],
+            "aliases": {
+                "ExcelParser": "GitFullStacker\\ExcelParser\\ExcelParserFacade"
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
